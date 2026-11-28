@@ -49,3 +49,8 @@ Thumbs.db
 .local/
 .handoff/
 brag-output/work/
+
+# Local env files (2026-11-28)
+.env
+.env.*
+!.env.example
